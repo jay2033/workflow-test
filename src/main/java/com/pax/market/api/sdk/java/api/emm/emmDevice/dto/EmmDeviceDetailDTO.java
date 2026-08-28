@@ -1,0 +1,125 @@
+package com.pax.market.api.sdk.java.api.emm.emmDevice.dto;
+
+import java.io.Serializable;
+import java.util.Date;
+
+public class EmmDeviceDetailDTO implements Serializable {
+
+    private static final long serialVersionUID = -7614345735938677210L;
+
+    private Long id;
+
+    private String name;
+
+    private String serialNo;
+
+    private String type;
+
+    private String status;
+
+    private String imei;
+
+    private String securityStatus;
+
+    private Date registerTime;
+
+    private EmmModelDTO model;
+
+    private EmmResellerDTO reseller;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getSerialNo() {
+        return serialNo;
+    }
+
+    public void setSerialNo(String serialNo) {
+        this.serialNo = serialNo;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getImei() {
+        return imei;
+    }
+
+    public void setImei(String imei) {
+        this.imei = imei;
+    }
+
+    public String getSecurityStatus() {
+        return securityStatus;
+    }
+
+    public void setSecurityStatus(String securityStatus) {
+        this.securityStatus = securityStatus;
+    }
+
+    public Date getRegisterTime() {
+        return registerTime;
+    }
+
+    public void setRegisterTime(Date registerTime) {
+        this.registerTime = registerTime;
+    }
+
+    public EmmModelDTO getModel() {
+        return model;
+    }
+
+    public void setModel(EmmModelDTO model) {
+        this.model = model;
+    }
+
+    public EmmResellerDTO getReseller() {
+        return reseller;
+    }
+
+    public void setReseller(EmmResellerDTO reseller) {
+        this.reseller = reseller;
+    }
+
+    @Override
+    public String toString() {
+        return "EmmDeviceDetailDTO{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", serialNo='" + serialNo + '\'' +
+                ", type='" + type + '\'' +
+                ", status='" + status + '\'' +
+                ", imei='" + imei + '\'' +
+                ", securityStatus='" + securityStatus + '\'' +
+                ", registerTime=" + registerTime +
+                ", model=" + model +
+                ", reseller=" + reseller +
+                '}';
+    }
+}
