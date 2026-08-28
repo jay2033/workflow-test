@@ -32,15 +32,13 @@ jobs:
           java-version: '8'
           distribution: 'temurin'
           server-id: maven-central-portal
-          server-username: MAVEN_USERNAME
-          server-password: MAVEN_PASSWORD
 
       # 3️⃣ Git 身份
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          echo "I'm main"
+          echo "I'm branch"
 
       # 4️⃣ 自动计算下一个 SNAPSHOT 版本
       - name: Compute next snapshot version
