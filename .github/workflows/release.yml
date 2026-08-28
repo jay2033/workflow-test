@@ -32,8 +32,6 @@ jobs:
           java-version: '8'
           distribution: 'temurin'
           server-id: maven-central-portal
-          server-username: MAVEN_USERNAME
-          server-password: MAVEN_PASSWORD
 
       # 3️⃣ Git 身份
       - name: Configure Git
